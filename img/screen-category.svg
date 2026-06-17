@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 402 874">
+  <rect width="402" height="874" fill="#fff"/>
+  <text x="28" y="82" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#111">Category</text>
+  <circle cx="68" cy="158" r="38" fill="#f5e8e6"/><circle cx="201" cy="158" r="38" fill="#f5e8e6"/><circle cx="334" cy="158" r="38" fill="#f5e8e6"/>
+  <circle cx="68" cy="158" r="13" fill="#CD2027"/><circle cx="201" cy="158" r="13" fill="#CD2027"/><circle cx="334" cy="158" r="13" fill="#CD2027"/>
+  <text x="28" y="260" font-family="Arial, sans-serif" font-size="25" font-weight="800" fill="#111">All Performances</text>
+  <rect x="28" y="300" width="132" height="190" rx="14" fill="#CD2027"/>
+  <rect x="180" y="300" width="194" height="54" rx="12" fill="#f8eeee"/>
+  <rect x="180" y="380" width="194" height="54" rx="12" fill="#f8eeee"/>
+  <rect x="180" y="460" width="194" height="54" rx="12" fill="#f8eeee"/>
+  <rect x="28" y="570" width="346" height="64" rx="14" fill="#f8eeee"/>
+  <rect x="28" y="654" width="346" height="64" rx="14" fill="#f8eeee"/>
+  <rect x="0" y="806" width="402" height="68" fill="#fff"/>
+  <circle cx="62" cy="838" r="8" fill="#222"/><circle cx="172" cy="838" r="8" fill="#CD2027"/><circle cx="282" cy="838" r="8" fill="#222"/>
+</svg>

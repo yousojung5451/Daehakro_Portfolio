@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daehakro Ticket Portfolio</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="favicon_io/site.webmanifest">
+  <link rel="shortcut icon" href="favicon_io/favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#hero" aria-label="대학로티켓 홈">
+      <img src="img/대학로티켓_로고_최종.png" alt="대학로티켓">
+    </a>
+
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#overview">프로젝트 / 기획의도</a>
+      <a href="#team">팀 구성</a>
+      <a href="#design">디자인 시스템</a>
+      <a href="#screens">모바일 화면</a>
+      <a href="#archive">아카이브</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Mobile Team Project</p>
+        <h1 id="hero-title">DAEHAKRO<br><span>TICKET</span></h1>
+        <p class="hero-desc">공연 예매 경험을 쉽고 즐겁게 만드는 대학로 공연 예매 모바일 플랫폼 리뉴얼 프로젝트</p>
+
+        <dl class="project-meta" aria-label="프로젝트 기본 정보">
+          <div>
+            <dt>작업 기간</dt>
+            <dd>2026.05 - 2026.06</dd>
+          </div>
+          <div>
+            <dt>프로젝트 유형</dt>
+            <dd>Team Project</dd>
+          </div>
+          <div>
+            <dt>담당 역할</dt>
+            <dd>UI Design / Publishing / Detail Page / PPT</dd>
+          </div>
+        </dl>
+
+        <div class="hero-actions">
+          <a class="btn primary mobile-preview-link" href="https://team-third.vercel.app/" target="_blank" rel="noopener">리뉴얼 프로젝트 보기</a>
+          <a class="btn" href="https://www.xn--vk1br5hppx9qddtd.com/main.do" target="_blank" rel="noopener">기존 공식 홈페이지</a>
+          <a class="btn" href="https://github.com/whthdbs9604/team_third/tree/main" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="daehakro_portfolio.pdf" target="_blank" rel="noopener">PPT 보기</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="대학로티켓 모바일 화면 목업">
+        <div class="ticket-deco deco-a" aria-hidden="true"></div>
+        <figure class="phone phone-back">
+          <img src="img/team-third.vercel.app_메뉴_402x874.png" alt="대학로티켓 메뉴 화면">
+        </figure>
+        <figure class="phone phone-center">
+          <div class="phone-site-shell">
+            <iframe
+              class="phone-site"
+              src="https://team-third.vercel.app/"
+              title="대학로티켓 리뉴얼 프로젝트 실제 사이트"
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="scroll-hint" aria-hidden="true">
+            <span>TOUCH</span>
+            <strong>SCROLL ↓</strong>
+          </div>
+        </figure>
+        <figure class="phone phone-right">
+          <img src="img/capture-detail-402x874.png" alt="대학로티켓 상세 페이지 화면">
+        </figure>
+        <div class="ticket-deco deco-b" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section two-column" id="overview" aria-labelledby="overview-title">
+      <article class="panel reveal">
+        <div class="section-title">
+          <span class="icon-badge" aria-hidden="true">01</span>
+          <h2 id="overview-title">Project Overview</h2>
+        </div>
+
+        <div class="info-list">
+          <div><strong>프로젝트명</strong><span>대학로티켓 (DAEHAKRO TICKET)</span></div>
+          <div><strong>목표</strong><span>공연 정보 탐색부터 예매까지 직관적인 모바일 사용자 경험 제공</span></div>
+          <div><strong>개발 환경</strong><span>HTML5 / CSS3 / SCSS / JavaScript / React / GitHub / Figma</span></div>
+          <div><strong>디바이스</strong><span>Mobile 중심</span></div>
+        </div>
+
+        <div class="tags" aria-label="주요 기능">
+          <span>공연 탐색</span>
+          <span>카테고리</span>
+          <span>검색</span>
+          <span>상세 페이지</span>
+          <span>리뷰</span>
+          <span>마이페이지</span>
+        </div>
+      </article>
+
+      <article class="panel reveal" id="planning" aria-labelledby="planning-title">
+        <div class="section-title">
+          <span class="icon-badge" aria-hidden="true">02</span>
+          <h2 id="planning-title">Planning</h2>
+        </div>
+
+        <p class="lead">기존 대학로 공연 정보 서비스의 분산된 정보, 복잡한 예매 과정, 모바일 탐색성의 한계를 개선하기 위해 공연 탐색부터 예매까지 자연스럽게 이어지는 흐름을 기획했습니다.</p>
+
+        <div class="planning-grid">
+          <article class="mini-card">
+            <span>Search</span>
+            <strong>공연 정보 탐색의 편의성 강화</strong>
+          </article>
+          <article class="mini-card">
+            <span>Ticket</span>
+            <strong>직관적인 예매 프로세스 제공</strong>
+          </article>
+          <article class="mini-card">
+            <span>User</span>
+            <strong>사용자 맞춤 추천 경험</strong>
+          </article>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="team" aria-labelledby="team-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Team</p>
+        <h2 id="team-title">팀 구성</h2>
+      </div>
+
+      <div class="team-grid reveal">
+        <article class="team-member-card">
+          <img class="member-avatar" src="img_미모지/조소윤_미모지.png" alt="조소윤 미모지">
+          <h3>조소윤</h3>
+          <strong>Project Manager / Publishing</strong>
+          <p>디자인: 메뉴, 마이페이지, 로그인 / 코딩: 리액트 기반 컴포넌트 제작, 메인 페이지, 메뉴, 마이페이지 / 기획서: 와이어프레임, 스타일 가이드</p>
+        </article>
+        <article class="team-member-card">
+          <img class="member-avatar" src="img_미모지/유소정_미모지.png" alt="유소정 미모지">
+          <h3>유소정</h3>
+          <strong>UI Design / Publishing</strong>
+          <p>디자인: 메인(UI), 상세(UI), 검색(와이어), 카테고리(와이어), 인디케이터, 사이트 로고, 아이콘 16종 / 코딩: 공연 상세 페이지 / 기획서: 개요, 작업 스케줄, 향후 개발 계획, PPT 표지 디자인, PPT 배경 디자인</p>
+        </article>
+        <article class="team-member-card">
+          <img class="member-avatar" src="img_미모지/정하영_미모지.png" alt="정하영 미모지">
+          <h3>정하영</h3>
+          <strong>UI Design / Publishing</strong>
+          <p>디자인: 상세페이지, 예매 단계 페이지(공연 일정 선택, 결제, 결제 완료창) / 코딩: 공연 일정 선택 페이지, 결제 완료 페이지 / 기획서: 시장조사, 기획의도, 벤치마킹</p>
+        </article>
+        <article class="team-member-card">
+          <img class="member-avatar" src="img_미모지/양호준_미모지.png" alt="양호준 미모지">
+          <h3>양호준</h3>
+          <strong>UI Design / Publishing</strong>
+          <p>디자인: 홈 화면, 카테고리, 파비콘 / 코딩: 예매 정보 입력 페이지, 검색 페이지 / 기획서: 주제 선정 이유, 사이트 분석, SWOT 분석, 포지셔닝 맵, 페르소나, 정보 구조 설계(IA), 프로토타입, 개발 환경</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="design" aria-labelledby="design-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Design System</p>
+        <h2 id="design-title">디자인 시스템</h2>
+      </div>
+
+      <div class="card-grid reveal">
+        <article class="system-card">
+          <span class="swatch red" aria-hidden="true"></span>
+          <h3>Color System</h3>
+          <p>Primary #CD2027, Black #000000, White #FFFFFF</p>
+        </article>
+        <article class="system-card">
+          <span class="type-sample" aria-hidden="true">Aa</span>
+          <h3>Typography</h3>
+          <p>Pretendard 기반의 선명하고 읽기 쉬운 모바일 타이포그래피</p>
+        </article>
+        <article class="system-card">
+          <span class="line-icon" aria-hidden="true"></span>
+          <h3>Icon Style</h3>
+          <p>정보 탐색과 예매 흐름을 돕는 단순한 라인/심볼 스타일</p>
+        </article>
+        <article class="system-card">
+          <button class="sample-btn" type="button">예매하기</button>
+          <h3>UI Guide</h3>
+          <p>버튼, 카드, 태그, 하단 내비게이션을 일관된 규칙으로 구성</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section screens-section" id="screens" aria-labelledby="screens-title">
+      <div class="section-heading reveal screens-heading">
+        <p class="eyebrow">Mobile Screens</p>
+        <h2 id="screens-title">모바일 주요 화면</h2>
+        <p>메인부터 예매 완료, 메뉴와 검색까지<br>실제 구현 화면 흐름을 정리했습니다.</p>
+      </div>
+
+      <div class="screen-slider reveal">
+        <button class="slider-btn prev" type="button" aria-label="이전 화면">‹</button>
+        <div class="screen-track">
+          <article class="screen-card">
+            <a href="https://team-third.vercel.app/" target="_blank" rel="noopener" aria-label="메인 홈 화면 프로젝트로 이동">
+              <figure class="screen-shot"><img src="디바이스/device-main.png" alt="HOME 화면"></figure>
+            </a>
+            <strong>01 HOME</strong>
+          </article>
+          <article class="screen-card">
+            <a href="https://team-third.vercel.app/" target="_blank" rel="noopener" aria-label="상세페이지 화면 프로젝트로 이동">
+              <figure class="screen-shot"><img src="디바이스/device-detail.png" alt="DETAIL 화면"></figure>
+            </a>
+            <strong>02 DETAIL</strong>
+          </article>
+          <article class="screen-card">
+            <a href="https://team-third.vercel.app/" target="_blank" rel="noopener" aria-label="예매창 화면 프로젝트로 이동">
+              <figure class="screen-shot"><img src="디바이스/device-Booking.png" alt="BOOKING 화면"></figure>
+            </a>
+            <strong>03 BOOKING</strong>
+          </article>
+          <article class="screen-card">
+            <a href="https://team-third.vercel.app/" target="_blank" rel="noopener" aria-label="예매 정보 입력 화면 프로젝트로 이동">
+              <figure class="screen-shot"><img src="디바이스/device-Booking Information.png" alt="BOOKING INFORMATION 화면"></figure>
+            </a>
+            <strong>04 BOOKING INFORMATION</strong>
+          </article>
+          <article class="screen-card">
+            <a href="https://team-third.vercel.app/" target="_blank" rel="noopener" aria-label="예매 완료 페이지 화면 프로젝트로 이동">
+              <figure class="screen-shot"><img src="디바이스/device-Booking Complete.png" alt="BOOKING COMPLETE 화면"></figure>
+            </a>
+            <strong>05 BOOKING COMPLETE</strong>
+          </article>
+          <article class="screen-card">
+            <a href="https://team-third.vercel.app/" target="_blank" rel="noopener" aria-label="검색 화면 프로젝트로 이동">
+              <figure class="screen-shot"><img src="디바이스/device-search.png" alt="SEARCH 화면"></figure>
+            </a>
+            <strong>06 SEARCH</strong>
+          </article>
+          <article class="screen-card">
+            <a href="https://team-third.vercel.app/" target="_blank" rel="noopener" aria-label="메뉴 화면 프로젝트로 이동">
+              <figure class="screen-shot"><img src="디바이스/device-menu.png" alt="MENU 화면"></figure>
+            </a>
+            <strong>07 MENU</strong>
+          </article>
+          <article class="screen-card">
+            <a href="https://team-third.vercel.app/" target="_blank" rel="noopener" aria-label="마이페이지 화면 프로젝트로 이동">
+              <figure class="screen-shot"><img src="디바이스/device-MyPage.png" alt="MY PAGE 화면"></figure>
+            </a>
+            <strong>08 MY PAGE</strong>
+          </article>
+          <article class="screen-card">
+            <a href="https://team-third.vercel.app/" target="_blank" rel="noopener" aria-label="로그인 화면 프로젝트로 이동">
+              <figure class="screen-shot"><img src="디바이스/device-Login.png" alt="LOGIN 화면"></figure>
+            </a>
+            <strong>09 LOGIN</strong>
+          </article>
+        </div>
+        <button class="slider-btn next" type="button" aria-label="다음 화면">›</button>
+      </div>
+    </section>
+
+    <section class="section two-column" id="archive" aria-labelledby="archive-title">
+      <h2 class="sr-only" id="archive-title">아카이브</h2>
+
+      <article class="panel ppt-panel reveal" id="ppt">
+        <div>
+          <p class="eyebrow">PPT</p>
+          <h2>발표 자료</h2>
+          <p class="lead">프로젝트 기획 과정, 디자인 시스템, 주요 화면, 회고까지 정리한 발표 자료입니다.</p>
+          <a class="btn primary" href="대학로티켓_PDF.pdf" target="_blank" rel="noopener">PPT 보기</a>
+        </div>
+        <figure class="ppt-thumb">
+          <img src="img/ppt-thumbnail.svg" alt="대학로티켓 발표자료 썸네일">
+        </figure>
+      </article>
+
+      <article class="panel reveal" id="live">
+        <p class="eyebrow">Live Project</p>
+        <h2>실제 프로젝트 연결</h2>
+        <p class="lead">React로 구현한 리뉴얼 프로젝트와 기존 공식 홈페이지를 비교해 볼 수 있습니다.</p>
+        <div class="split-actions">
+          <a class="btn primary" href="https://team-third.vercel.app/" target="_blank" rel="noopener">실제 프로젝트</a>
+          <a class="btn" href="https://www.xn--vk1br5hppx9qddtd.com/main.do" target="_blank" rel="noopener">기존 공식 홈페이지</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section two-column bottom-grid" aria-labelledby="github-title">
+      <article class="panel reveal" id="github">
+        <p class="eyebrow">GitHub</p>
+        <h2 id="github-title">프로젝트 아카이브</h2>
+        <p class="lead">코드, 작업 산출물, 프로젝트 정리 내용을 저장소에서 확인할 수 있습니다.</p>
+        <a class="btn" href="https://github.com/whthdbs9604/team_third/tree/main" target="_blank" rel="noopener">GitHub 저장소 바로가기</a>
+      </article>
+
+      <article class="panel reveal" id="retrospective" aria-labelledby="retrospective-title">
+        <p class="eyebrow">Retrospective</p>
+        <h2 id="retrospective-title">프로젝트 회고</h2>
+        <div class="retro-list">
+          <p><strong>배운 점</strong> 모바일 사용자의 탐색 흐름을 기준으로 화면 우선순위를 정리했습니다.</p>
+          <p><strong>협업 경험</strong> 역할을 나누고 공통 UI 규칙을 맞추며 결과물의 통일감을 높였습니다.</p>
+          <p><strong>문제 해결</strong> 제한된 화면 안에서 정보량과 예매 행동을 균형 있게 배치했습니다.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>DAEHAKRO TICKET</strong>
+    <span>Mobile Team Project</span>
+    <small>© 2026 DAEHAKRO TICKET TEAM. All rights reserved.</small>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 402 874">
+  <rect width="402" height="874" fill="#fff"/>
+  <text x="28" y="82" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#111">My Page</text>
+  <circle cx="68" cy="150" r="34" fill="#f5e8e6"/>
+  <text x="120" y="150" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#111">Hello, User</text>
+  <rect x="28" y="236" width="346" height="62" rx="14" fill="#f8eeee"/>
+  <rect x="28" y="322" width="346" height="62" rx="14" fill="#f8eeee"/>
+  <rect x="28" y="408" width="346" height="62" rx="14" fill="#f8eeee"/>
+  <rect x="28" y="494" width="346" height="62" rx="14" fill="#f8eeee"/>
+  <rect x="28" y="580" width="346" height="62" rx="14" fill="#f8eeee"/>
+  <rect x="0" y="806" width="402" height="68" fill="#fff"/>
+  <circle cx="62" cy="838" r="8" fill="#222"/><circle cx="172" cy="838" r="8" fill="#222"/><circle cx="282" cy="838" r="8" fill="#CD2027"/>
+</svg>

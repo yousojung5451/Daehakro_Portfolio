@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 402 874">
+  <rect width="402" height="874" fill="#fff"/>
+  <rect x="0" y="0" width="402" height="74" fill="#fff"/>
+  <circle cx="34" cy="38" r="11" fill="#CD2027"/>
+  <text x="54" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111">DAEHAKRO TICKET</text>
+  <text x="28" y="126" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#111">Today Ranking</text>
+  <rect x="28" y="166" width="98" height="170" rx="12" fill="#CD2027"/>
+  <rect x="152" y="166" width="98" height="170" rx="12" fill="#1c1c1c"/>
+  <rect x="276" y="166" width="98" height="170" rx="12" fill="#7f171d"/>
+  <text x="56" y="260" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">PLAY</text>
+  <text x="180" y="260" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">MUSICAL</text>
+  <text x="305" y="260" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">SHOW</text>
+  <text x="28" y="400" font-family="Arial, sans-serif" font-size="25" font-weight="800" fill="#111">Recommended</text>
+  <rect x="28" y="438" width="346" height="92" rx="16" fill="#f8eeee"/>
+  <rect x="28" y="554" width="346" height="92" rx="16" fill="#f8eeee"/>
+  <rect x="28" y="670" width="346" height="92" rx="16" fill="#f8eeee"/>
+  <rect x="0" y="806" width="402" height="68" fill="#fff"/>
+  <circle cx="62" cy="838" r="8" fill="#CD2027"/>
+  <circle cx="172" cy="838" r="8" fill="#222"/>
+  <circle cx="282" cy="838" r="8" fill="#222"/>
+</svg>
